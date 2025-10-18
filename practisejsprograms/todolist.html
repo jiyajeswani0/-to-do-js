@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+</head>
+<body>
+    <label for="task">To-Do list</label>
+    <input id="task" class="task" placeholder="Enter task">
+    <button onclick=" todo();
+    ">Add</button>
+    <script>
+const todolist=[];
+function todo(){
+    const input= document.querySelector('.task');
+    const name= input.value;
+    if(name===""){
+        console.log("enter task");
+        return;
+    }
+    todolist.push(name);
+    console.log(todolist)
+    input.value="";
+}
+    </script>
+</body>
+</html>
